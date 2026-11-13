@@ -8,7 +8,7 @@ Computer Engineering student in Mumbai. Agent tooling, CLIs, terminal interfaces
 
 ## Skills &mdash; [`veylith`](https://github.com/asterxsk/veylith)
 
-The set I run on every build. Rules, not tutorials, and nothing installs behind your back.
+The skills I run before any important work. Rules, not tutorials.
 
 ```bash
 npx skills add asterxsk/veylith -g -y
