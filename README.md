@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" alt="asterxsk. Computer Engineering student in Mumbai. Agent tooling, CLIs, terminal interfaces, and the veylith skills I use daily." width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" alt="asterxsk. Computer Engineering student in Mumbai. Agent tooling, CLIs, terminal interfaces, and the skills I use daily." width="100%"></picture></p>
 
 <p align="center">
 Computer Engineering student in Mumbai. Agent tooling, CLIs, terminal interfaces, and the skills I build with.
@@ -6,12 +6,12 @@ Computer Engineering student in Mumbai. Agent tooling, CLIs, terminal interfaces
 
 ---
 
-## Skills &mdash; [`veylith`](https://github.com/asterxsk/veylith)
+## Skills
 
 The skills I run before any important work. Rules, not tutorials.
 
 ```bash
-npx skills add asterxsk/veylith -g -y
+npx skills add asterxsk/skills -g -y
 ```
 
 ---
@@ -84,7 +84,7 @@ npx skills add asterxsk/veylith -g -y
 | **Go** | croctui |
 | **C** | Dijkstra-Router |
 | **C#** | wwnh |
-| **Markdown** | veylith |
+| **Markdown** | skills |
 
 ---
 
