@@ -72,19 +72,10 @@ npx skills add asterxsk/skills -g -y
 
 ---
 
-## Stack
+## Currently working on
 
-| | |
-|:--|:--|
-| **TypeScript** | kiln &middot; quick-titles &middot; nextframe &middot; CampusNodes |
-| **Rust** | zet &middot; tordln &middot; ternitor |
-| **Kotlin** | sonder |
-| **JavaScript** | croctui &middot; pyrogamma &middot; CampusNodes |
-| **Python** | eruditos &middot; autoclicker |
-| **Go** | croctui |
-| **C** | Dijkstra-Router |
-| **C#** | wwnh |
-| **Markdown** | skills |
+- Doodleverse
+- A router, still in development. I'll publish it once it's finished.
 
 ---
 
