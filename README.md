@@ -75,7 +75,7 @@ npx skills add asterxsk/skills -g -y
 ## Currently working on
 
 - Doodleverse
-- A router, still in development. I'll publish it once it's finished.
+- A unified API key bank and router that connects popular subscription services to your preferred CLI tools. Still in development; I'll publish it once it's finished.
 
 ---
 
