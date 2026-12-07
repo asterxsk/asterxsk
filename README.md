@@ -74,8 +74,7 @@ npx skills add asterxsk/skills -g -y
 
 ## Currently working on
 
-- Doodleverse
-- A unified API key bank and router that connects popular subscription services to your preferred CLI tools. Still in development; I'll publish it once it's finished.
+Doodleverse - If Excalidraw and Miro had a lovechild, and then I add very niche features this is what happens.
 
 ---
 
