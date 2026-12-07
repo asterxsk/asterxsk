@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" alt="asterxsk. Computer Engineering student in Mumbai. Agent tooling, CLIs, terminal interfaces, and the skills I use daily." width="100%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark-new.svg"><img src="./assets/hero-light-new.svg" alt="asterxsk. Computer Engineering student in Mumbai. Agent tooling, CLIs, terminal interfaces, and the skills I use daily." width="100%"></picture></p>
 
 <p align="center">
 Computer Engineering student in Mumbai. Agent tooling, CLIs, terminal interfaces, and the skills I build with.
