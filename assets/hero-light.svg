@@ -51,11 +51,11 @@
   <text x="608" y="110" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#111111">skills</text>
   <text x="836" y="110" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6b6b6b">skills</text>
   <rect x="596" y="118" width="252" height="1" fill="#e5e5e5" shape-rendering="crispEdges"/>
-  <text x="608" y="138" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#111111">zet</text>
+  <text x="608" y="138" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#111111">hush</text>
   <text x="836" y="138" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6b6b6b">rust</text>
   <rect x="596" y="146" width="252" height="1" fill="#e5e5e5" shape-rendering="crispEdges"/>
-  <text x="608" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#111111">kiln</text>
-  <text x="836" y="166" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6b6b6b">typescript</text>
+  <text x="608" y="166" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#111111">doodleverse</text>
+  <text x="836" y="166" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#6b6b6b">rust</text>
 
   <!-- section: bottom rail -->
   <rect x="32" y="188" height="1" width="0" fill="#e5e5e5" shape-rendering="crispEdges">
